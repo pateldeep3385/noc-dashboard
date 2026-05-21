@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/noc-dashboard/static/css/main.cfa29a7b.css",
+    "main.js": "/noc-dashboard/static/js/main.396adec6.js",
+    "index.html": "/noc-dashboard/index.html",
+    "main.cfa29a7b.css.map": "/noc-dashboard/static/css/main.cfa29a7b.css.map",
+    "main.396adec6.js.map": "/noc-dashboard/static/js/main.396adec6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cfa29a7b.css",
+    "static/js/main.396adec6.js"
+  ]
+}
